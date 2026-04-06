@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+*.log
+*.db
+node_modules/
+.env
+
+# ML model files
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# HuggingFace / training outputs
+backend/results/
+backend/models/category_model/

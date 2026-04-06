@@ -1,0 +1,12 @@
+Flask
+flask-cors
+pandas
+torch
+transformers
+datasets
+scikit-learn
+statsmodels
+accelerate
+joblib
+flask-sqlalchemy
+flask-bcrypt
