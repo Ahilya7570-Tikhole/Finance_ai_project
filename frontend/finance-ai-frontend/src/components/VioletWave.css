@@ -1,0 +1,17 @@
+.violet-wave-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 90vh; /* Don't stretch all the way to footer */
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.violet-wave-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  /* preserveAspectRatio="none" stretches it naturally, so it fills width/height */
+}
